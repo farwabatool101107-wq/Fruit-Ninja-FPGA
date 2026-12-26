@@ -130,3 +130,10 @@ Developed as a university Digital Logic Design project and awarded third place a
 ## Project status
 
 The Verilog, XDC and Tcl files in this package are preserved from the supplied project archive. This GitHub packaging update does not modify the HDL or pin assignments, and no new synthesis or hardware validation has been performed as part of repackaging.
+
+## Contributors
+
+- [Farwa Batool](https://github.com/USERNAME)
+- [Huzaifa Atta](https://github.com/USERNAME)
+- [Muhammad Waqas Ali](https://github.com/USERNAME)
+- [Shiza Ahmed](https://github.com/USERNAME)
