@@ -1,0 +1,28 @@
+# Vivado-generated projects, caches, runs and simulation output
+vivado_project/
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+*.jou
+*.log
+*.str
+*.wdb
+*.dcp
+*.bit
+*.bin
+*.ltx
+
+# Local editor and operating system files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
